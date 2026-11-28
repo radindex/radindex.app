@@ -47,10 +47,17 @@
     "url": "https://radindex.app/es/",
     "image": "https://radindex.app/assets/og-image.png",
     "inLanguage": "es",
+    "sameAs": [
+      "https://www.youtube.com/@RadIndex",
+      "https://www.instagram.com/radindexapp"
+    ],
     "author": {
       "@type": "Person",
       "name": "Simone",
-      "jobTitle": "TSRM"
+      "jobTitle": "TSRM",
+      "sameAs": [
+        "https://www.linkedin.com/in/simonezen"
+      ]
     },
     "offers": {
       "@type": "Offer",
@@ -393,6 +400,22 @@
     .quote-text { font-size: clamp(18px, 3vw, 24px); font-weight: 500; color: rgba(245,245,247,0.85); line-height: 1.6; letter-spacing: -0.2px; margin-bottom: 28px; }
     .quote-text em { font-style: normal; color: #8AADDE; }
     .quote-author { font-size: 13px; color: rgba(255,255,255,0.32); letter-spacing: 0.3px; }
+
+    /* ══════════════════════════════════════════ VIDEO (YouTube) */
+    .video-section { background: var(--surface); padding: 88px 24px; text-align: center; border-top: 1px solid var(--border); }
+    .video-card { display: block; max-width: 640px; margin: 0 auto; text-align: left; text-decoration: none; color: inherit; background: var(--bg); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s; }
+    .video-card:hover { transform: translateY(-2px); border-color: var(--blue); box-shadow: 0 8px 28px rgba(65,109,190,0.14); }
+    .video-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: radial-gradient(120% 120% at 30% 20%, #1B3466 0%, var(--hero-bg) 70%); }
+    .video-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .video-thumb-text { position: absolute; left: 24px; bottom: 20px; right: 100px; color: rgba(245,245,247,0.9); font-size: clamp(20px, 4vw, 30px); font-weight: 800; letter-spacing: -0.6px; line-height: 1.15; }
+    .video-play { position: absolute; right: 18px; bottom: 18px; width: 64px; height: 44px; border-radius: 14px; background: rgba(255,0,0,0.92); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,0.35); }
+    .video-play svg { width: 22px; height: 22px; fill: #fff; margin-left: 3px; }
+    .video-meta { display: block; padding: 18px 22px 20px; }
+    .video-kicker { display: block; font-size: 11px; font-weight: 700; color: var(--blue); letter-spacing: 1.1px; text-transform: uppercase; margin-bottom: 6px; }
+    .video-name { display: block; font-size: 18px; font-weight: 700; color: var(--text); line-height: 1.35; margin-bottom: 4px; }
+    .video-len { display: block; font-size: 13px; color: var(--text2); }
+    .video-channel { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 12px 22px; border-radius: 12px; border: 1.5px solid var(--blue); color: var(--blue); font-size: 14px; font-weight: 600; text-decoration: none; transition: background 0.15s, color 0.15s; }
+    .video-channel:hover { background: var(--blue); color: #fff; }
 
     /* ══════════════════════════════════════════ PRICING */
     .pricing-section { background: var(--bg); padding: 88px 24px; text-align: center; border-top: 1px solid var(--border); }
@@ -800,6 +823,15 @@
   </div>
 </section>
 
+<!-- ═══════════════════════════════════════════════════ VIDEO (YouTube) -->
+<section class="video-section" id="video">
+  <span class="section-tag" data-i18n="videoTag">Vídeo</span>
+  <h2 class="section-title" data-i18n="videoTitle">La radiología explicada, en YouTube</h2>
+  <p class="section-sub" data-i18n="videoSub">Cada semana, un vídeo sobre lo que hay detrás de la imagen, y Shorts sobre los errores de posicionamiento más frecuentes.</p>
+  <div data-i18n-html="videoCard"><a class="video-card" href="https://www.youtube.com/@RadIndex/videos" target="_blank" rel="noopener"><span class="video-thumb"><span class="video-thumb-text">Cómo funcionan los rayos X</span><span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span class="video-meta"><span class="video-kicker">Muy pronto en español</span><span class="video-name">Cómo funcionan los rayos X: del tubo a la imagen</span><span class="video-len">Un vídeo nuevo cada semana, explicado por un técnico en radiología</span></span></a></div>
+  <a class="video-channel" href="https://www.youtube.com/@RadIndex" target="_blank" rel="noopener" data-i18n="videoChannel">Ir al canal de YouTube</a>
+</section>
+
 <!-- ═══════════════════════════════════════════════════ PRICING -->
 <section class="pricing-section" id="pricing">
   <span class="section-tag" data-i18n="priceTag">Precios</span>
@@ -955,7 +987,7 @@
   <div class="footer-links">
     <a href="/es/proiezioni-radiografiche/" data-i18n="footerProj">Proyecciones radiográficas</a>
     <a href="mailto:info@radindex.app">info@radindex.app</a>
-    <a href="https://t.me/radindexapp" target="_blank">Telegram</a>
+    <a href="https://www.youtube.com/@RadIndex" target="_blank" rel="noopener">YouTube</a>
     <a href="https://www.instagram.com/radindexapp" target="_blank">Instagram</a>
     <a href="https://www.linkedin.com/in/simonezen" target="_blank" rel="noopener">LinkedIn</a>
     <a href="/privacy.html">Privacy Policy</a>
@@ -1007,6 +1039,10 @@ const T = {
     tc3t: 'Fonti accademiche verificate', tc3d: 'Contenuto basato su Mazzuccato (EdiSES) e Bontrager/Lampignano (Elsevier), i testi di riferimento per la formazione TSRM. 147 schede revisionate una per una.',
     quoteText: 'Ho sviluppato Rad Index perché il manuale che cercavo <em>non esisteva</em>. Volevo qualcosa di preciso, professionale e sempre disponibile.',
     quoteAuthor: '— Simone, TSRM  ·  Sviluppatore di Rad Index',
+    videoTag: 'Video', videoTitle: 'La radiologia spiegata, su YouTube',
+    videoSub: `Ogni settimana un video su cosa c'è dietro l'immagine, e Short sugli errori di posizionamento più comuni.`,
+    videoCard: `<a class="video-card" href="https://www.youtube.com/watch?v=GyiERHsvyAI" target="_blank" rel="noopener"><span class="video-thumb"><img src="/assets/video/raggi_x_it.jpg" alt="Come funzionano i raggi X: miniatura del video" width="960" height="540" loading="lazy"><span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span class="video-meta"><span class="video-kicker">Nuovo video</span><span class="video-name">Come funzionano i raggi X: dal tubo all'immagine</span><span class="video-len">8:50 · spiegato da un tecnico di radiologia</span></span></a>`,
+    videoChannel: 'Vai al canale YouTube',
     priceTag: 'Prezzi', priceTitle: 'Semplice e trasparente',
     priceSub: 'Pagamento unico. Accesso permanente. Aggiornamenti inclusi.',
     priceBadge: 'Accesso completo', priceSubCard: 'Pagamento unico · Accesso permanente · iOS e Android',
@@ -1076,6 +1112,10 @@ const T = {
     tc3t: 'Verified academic sources', tc3d: 'Content based on Mazzuccato (EdiSES) and Bontrager/Lampignano (Elsevier), the standard textbooks for radiographer training. 147 cards reviewed one by one.',
     quoteText: 'I developed Rad Index because the reference I was looking for <em>didn\'t exist</em>. I wanted something precise, professional and always available.',
     quoteAuthor: '— Simone, Radiographer  ·  Developer of Rad Index',
+    videoTag: 'Video', videoTitle: 'Radiology explained, on YouTube',
+    videoSub: `Every week, a video on what's behind the image, plus Shorts on the most common positioning mistakes.`,
+    videoCard: `<a class="video-card" href="https://www.youtube.com/@RadIndex/videos" target="_blank" rel="noopener"><span class="video-thumb"><span class="video-thumb-text">How X-rays work</span><span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span class="video-meta"><span class="video-kicker">Coming soon in English</span><span class="video-name">How X-rays work: from the tube to the image</span><span class="video-len">New long videos every week, explained by a radiographer</span></span></a>`,
+    videoChannel: 'Go to the YouTube channel',
     priceTag: 'Pricing', priceTitle: 'Simple and transparent',
     priceSub: 'One-time payment. Permanent access. Updates included.',
     priceBadge: 'Full access', priceSubCard: 'One-time payment · Permanent access · iOS & Android',
@@ -1145,6 +1185,10 @@ const T = {
     tc3t: 'Fuentes académicas verificadas', tc3d: 'Contenido basado en Mazzuccato (EdiSES) y Bontrager/Lampignano (Elsevier), los textos de referencia para la formación en radiología. 147 fichas revisadas una por una.',
     quoteText: 'Desarrollé Rad Index porque el manual que buscaba <em>no existía</em>. Quería algo preciso, profesional y siempre disponible.',
     quoteAuthor: '— Simone, Técnico de Radiología  ·  Desarrollador de Rad Index',
+    videoTag: 'Vídeo', videoTitle: 'La radiología explicada, en YouTube',
+    videoSub: `Cada semana, un vídeo sobre lo que hay detrás de la imagen, y Shorts sobre los errores de posicionamiento más frecuentes.`,
+    videoCard: `<a class="video-card" href="https://www.youtube.com/@RadIndex/videos" target="_blank" rel="noopener"><span class="video-thumb"><span class="video-thumb-text">Cómo funcionan los rayos X</span><span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span class="video-meta"><span class="video-kicker">Muy pronto en español</span><span class="video-name">Cómo funcionan los rayos X: del tubo a la imagen</span><span class="video-len">Un vídeo nuevo cada semana, explicado por un técnico en radiología</span></span></a>`,
+    videoChannel: 'Ir al canal de YouTube',
     priceTag: 'Precios', priceTitle: 'Simple y transparente',
     priceSub: 'Pago único. Acceso permanente. Actualizaciones incluidas.',
     priceBadge: 'Acceso completo', priceSubCard: 'Pago único · Acceso permanente · iOS y Android',
